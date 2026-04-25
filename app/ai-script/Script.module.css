@@ -1,0 +1,65 @@
+.header {
+  margin-bottom: var(--space-xl);
+}
+
+.description {
+  font-size: 14px;
+  color: var(--text-muted);
+  max-width: 600px;
+}
+
+.editorCard {
+  padding: 0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.editorWrapper {
+  display: flex;
+  background-color: #fcfcfc;
+  min-height: 400px;
+}
+
+.lineNumbers {
+  padding: var(--space-lg) var(--space-md);
+  background-color: var(--background);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  color: var(--text-muted);
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  font-size: 13px;
+  text-align: right;
+  user-select: none;
+  min-width: 60px;
+}
+
+.textarea {
+  flex: 1;
+  padding: var(--space-lg);
+  border: none;
+  background: transparent;
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-main);
+  resize: none;
+  outline: none;
+}
+
+.footer {
+  margin-top: var(--space-xl);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.actions {
+  display: flex;
+  gap: var(--space-md);
+}
+
+@media (prefers-color-scheme: dark) {
+  .editorWrapper {
+    background-color: #0f172a;
+  }
+}

@@ -1,0 +1,14 @@
+.header {
+  margin-bottom: var(--space-xl);
+}
+
+.description {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+@media (max-width: 768px) {
+  .description {
+    font-size: 13px;
+  }
+}
